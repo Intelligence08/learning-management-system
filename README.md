@@ -2,9 +2,7 @@
 
 > **Project:** Learning Management System (Frontend)
 ></br>
-> **Author:** MD. Amdad Islam
-></br>
-> **Repository:** [https://github.com/amdadislam01/learning-management-system](https://github.com/amdadislam01/learning-management-system)
+> **Repository:** [https://github.com/intelligence08/learning-management-system](https://github.com/intelligence08/learning-management-system)
 
 ---
 
@@ -68,7 +66,7 @@ Before running this project, ensure you have the following installed:
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/amdadislam01/learning-management-system.git
+git clone https://github.com/intelligence08/learning-management-system.git
 cd learning-management-system
 ```
 
@@ -138,12 +136,3 @@ netlify deploy
 3. Commit your changes
 4. Open a Pull Request
 
----
-
-## 📞 Contact
-
-* GitHub: [amdadislam01](https://github.com/amdadislam01)
-* Email: [amdad20063@gmail.com](mailto:amdad20063@gmail.com) 
-
----
-*Prepared with ❤️ for MD. Amdad Islam*
