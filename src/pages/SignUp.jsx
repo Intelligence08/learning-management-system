@@ -2,6 +2,7 @@ import React from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { Link } from "react-router-dom";
 import { faHome } from "@fortawesome/free-regular-svg-icons";
+import { faGear } from "@fortawesome/free-solid-svg-icons";
 
 import element1 from "../../public/Images/element-01.png";
 import element2 from "../../public/Images/element-02.png";
@@ -15,9 +16,19 @@ const SignUp = () => {
     <>
       {/* Banner */}
       <div className="section-banner bg-[#f3f9ff] h-[400px] py-[50px] lg:py-[90px] flex flex-col justify-center items-center relative">
+        
+        {/* Settings Button (Top Right) */}
+        <Link
+          to="/settings"
+          className="absolute top-6 right-6 text-[#404a60] hover:text-[#076dcd] text-xl transition-colors duration-300"
+        >
+          <FontAwesomeIcon icon={faGear} />
+        </Link>
+
         <h1 className="chakrapetch-font font-bold text-5xl lg:text-6xl mb-5 text-[#222e48]">
           Sign Up
         </h1>
+
         <ul className="flex items-center gap-2">
           <li className="cursor-pointer">
             <Link to="/">
@@ -28,22 +39,49 @@ const SignUp = () => {
           /
           <li className="cursor-pointer">
             <Link to="/signup">
-              <span className="text-sm xl:text-md text-[#f37739]">Sign Up</span>
+              <span className="text-sm xl:text-md text-[#f37739]">
+                Sign Up
+              </span>
             </Link>
           </li>
         </ul>
 
         {/* Decorative Shapes */}
-        <img src={element1} alt="shape" className="absolute left-30 top-30 hidden md:block" />
-        <img src={element2} alt="shape" className="absolute left-20 top-60 hidden md:block" />
-        <img src={element3} alt="shape" className="absolute right-96 bottom-10 hidden lg:block" />
-        <img src={element4} alt="shape" className="absolute right-30 bottom-30 hidden lg:block" />
-        <img src={element5} alt="shape" className="absolute right-30 top-70 w-[20px] h-[20px] hidden sm:flex" />
-        <img src={element5} alt="shape" className="absolute left-10 bottom-50 w-[25px] h-[25px] hidden sm:flex" />
+        <img
+          src={element1}
+          alt="shape"
+          className="absolute left-30 top-30 hidden md:block"
+        />
+        <img
+          src={element2}
+          alt="shape"
+          className="absolute left-20 top-60 hidden md:block"
+        />
+        <img
+          src={element3}
+          alt="shape"
+          className="absolute right-96 bottom-10 hidden lg:block"
+        />
+        <img
+          src={element4}
+          alt="shape"
+          className="absolute right-30 bottom-30 hidden lg:block"
+        />
+        <img
+          src={element5}
+          alt="shape"
+          className="absolute right-30 top-70 w-[20px] h-[20px] hidden sm:flex"
+        />
+        <img
+          src={element5}
+          alt="shape"
+          className="absolute left-10 bottom-50 w-[25px] h-[25px] hidden sm:flex"
+        />
       </div>
 
       {/* Sign Up Section */}
       <div className="px-[2%] lg:px-[12%] sm:px-[8%] py-[50px] lg:py-[80px] w-full flex flex-col lg:flex-row gap-10 justify-between items-center xl:gap-20 relative">
+        
         {/* Form Section */}
         <div className="lg:w-1/2 w-full">
           <form
@@ -54,6 +92,7 @@ const SignUp = () => {
             <h2 className="text-[#222e48] text-2xl lg:text-4xl font-semibold pb-2">
               Create an Account
             </h2>
+
             <p className="text-[#404a60] text-sm lg:text-md">
               Fill in your details to join us
             </p>
@@ -123,14 +162,13 @@ const SignUp = () => {
               </p>
             </div>
 
-            {/* Button */}
+            {/* Sign Up Button */}
             <div className="mt-8">
               <button
-                className="btn custom-btn bg-[#076dcd] hover:bg-black text-white px-6 py-3 rounded-full text-sm cursor-pointer transition-colors duration-300"
+                className="bg-[#076dcd] hover:bg-black text-white px-6 py-3 rounded-full text-sm cursor-pointer transition-colors duration-300"
                 type="submit"
               >
                 Sign Up
-                <i className="bi bi-arrow-up-right ps-2"></i>
               </button>
             </div>
           </form>
