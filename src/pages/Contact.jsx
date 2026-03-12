@@ -38,7 +38,7 @@ const Contact = () => {
         <h1 className="chakrapetch-font font-bold text-5xl lg:text-6xl mb-5 text-[#222e48]">
           Contact
         </h1>
-        <ul className="flex items-center gap-2">
+        {/* <ul className="flex items-center gap-2">
           <li className="cursor-pointer">
             <Link to="/">
               <FontAwesomeIcon icon={faHome} className="pr-1" />
@@ -51,7 +51,7 @@ const Contact = () => {
               <span className="text-sm xl:text-md text-[#f37739]">Contact</span>
             </Link>
           </li>
-        </ul>
+        </ul> */}
 
         <img
           src={element1}
